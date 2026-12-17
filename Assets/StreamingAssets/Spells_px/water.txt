@@ -1,0 +1,9 @@
+count=8
+cellw=98
+orbcount=5
+orbwidth=81
+orbpivotx=0.4949
+orbpivoty=0.5227
+puddlewidth=85
+splashpivotx=0.4949
+splashpivoty=0.0511

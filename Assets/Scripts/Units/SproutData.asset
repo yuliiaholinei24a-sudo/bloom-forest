@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb894afecdd4fc4face92f8511531bb, type: 3}
+  m_Name: SproutData
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  displayName: Sprout
+  enemyDisplayName: Fang
+  cost: 3
+  portrait: {fileID: -8896125444110756434, guid: b2c3d4e5f67890123456789abcdef111, type: 3}
+  maxHp: 800
+  damage: 90
+  attackInterval: 1
+  attackRange: 1.3
+  detectionRadius: 5
+  moveSpeed: 2
+  bodyRadius: 0.4
+  isFlying: 0
+  canTarget: 5
+  hitDelay: 0.3
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 9
+  framesFolder: Sprout
+  framesPerSecond: 10
+  idleFramesPerSecond: 3
+  framesScale: 1
+  framesPixelsPerUnit: 100
+  playerPrefab: {fileID: 5432127210163777990, guid: 84e2f4eb3a29af145ae4ce2574f30439, type: 3}
+  enemyPrefab: {fileID: 5432127210163777990, guid: 84e2f4eb3a29af145ae4ce2574f30439, type: 3}
+  attackSfx: {fileID: 0}

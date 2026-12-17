@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb894afecdd4fc4face92f8511531bb, type: 3}
+  m_Name: Gloom_WispData
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  displayName: Wisp
+  enemyDisplayName: 
+  cost: 3
+  portrait: {fileID: 0}
+  maxHp: 320
+  damage: 55
+  attackInterval: 1
+  attackRange: 5
+  detectionRadius: 6.5
+  moveSpeed: 1.8
+  bodyRadius: 0.35
+  isFlying: 0
+  canTarget: 7
+  hitDelay: 0.25
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 12
+  shootsBolt: 1
+  boltColor: {r: 0.31, g: 0.84, b: 0.75, a: 1}
+  boltSize: 0.35
+  boltHeight: 0.5
+  framesFolder: Gloom_Wisp
+  framesPerSecond: 6
+  idleFramesPerSecond: 3
+  framesScale: 1
+  framesPixelsPerUnit: 15
+  playerPrefab: {fileID: 4857059361104428694, guid: 043b026af2d58b048932fb52297e8b18, type: 3}
+  enemyPrefab: {fileID: 4857059361104428694, guid: 043b026af2d58b048932fb52297e8b18, type: 3}
+  attackSfx: {fileID: 0}

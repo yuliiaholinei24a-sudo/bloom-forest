@@ -1,0 +1,7 @@
+fallcount=3
+fallcellw=27
+hitcount=5
+hitcellw=74
+ringwidth=66
+pivotx=0.5135
+pivoty=0.3894

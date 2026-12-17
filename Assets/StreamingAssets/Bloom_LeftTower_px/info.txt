@@ -1,0 +1,14 @@
+ppu=60.000
+pivotx=0.50000
+pivoty=0.39346
+collapse=6
+bartop=192.780
+pixel=1
+sheetcols=8
+cellw=300
+cellh=364
+count=31
+shotx=36.000
+shoty=26.800
+openuntil=0.150
+water=1

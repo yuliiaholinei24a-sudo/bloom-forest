@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb894afecdd4fc4face92f8511531bb, type: 3}
+  m_Name: PuffData
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  displayName: Puff
+  enemyDisplayName: Wisp
+  cost: 3
+  portrait: {fileID: -8896125444110756433, guid: a1b2c3d4e5f67890123456789abcdef0, type: 3}
+  maxHp: 400
+  damage: 65
+  attackInterval: 1
+  attackRange: 5
+  detectionRadius: 6.5
+  moveSpeed: 1.8
+  bodyRadius: 0.35
+  isFlying: 0
+  canTarget: 7
+  hitDelay: 0.25
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 12
+  shootsBolt: 1
+  boltColor: {r: 1, g: 0.84, b: 0.42, a: 1}
+  boltSize: 0.35
+  boltHeight: 0.5
+  framesFolder: Puff
+  framesPerSecond: 6
+  idleFramesPerSecond: 2
+  framesScale: 1
+  framesPixelsPerUnit: 85
+  playerPrefab: {fileID: 1592817726676740083, guid: d57c4972450c86f4aac7d82f62bc3324, type: 3}
+  enemyPrefab: {fileID: 1592817726676740083, guid: d57c4972450c86f4aac7d82f62bc3324, type: 3}
+  attackSfx: {fileID: 0}

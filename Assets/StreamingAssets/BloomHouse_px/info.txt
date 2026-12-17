@@ -1,0 +1,13 @@
+ppu=83.720
+pivotx=0.50000
+pivoty=0.38708
+collapse=6
+bartop=222.980
+pixel=1
+sheetcols=8
+cellw=424
+cellh=416
+count=31
+smokex=-90.000
+smokey=211.000
+smokeuntil=0.458

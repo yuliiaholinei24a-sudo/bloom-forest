@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb894afecdd4fc4face92f8511531bb, type: 3}
+  m_Name: Gloom_FlapData
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  displayName: Flap
+  enemyDisplayName: 
+  cost: 4
+  portrait: {fileID: 0}
+  maxHp: 260
+  damage: 45
+  attackInterval: 1
+  attackRange: 3
+  detectionRadius: 5
+  moveSpeed: 3
+  bodyRadius: 0.4
+  isFlying: 1
+  canTarget: 7
+  hitDelay: 0.25
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 9
+  framesFolder: Gloom_Flap
+  framesPerSecond: 7
+  idleFramesPerSecond: 3
+  framesScale: 1
+  framesPixelsPerUnit: 15
+  playerPrefab: {fileID: 4857059361104428694, guid: 2bfc2f1a5b19ff740a281f8f6d213759, type: 3}
+  enemyPrefab: {fileID: 4857059361104428694, guid: 2bfc2f1a5b19ff740a281f8f6d213759, type: 3}
+  attackSfx: {fileID: 0}

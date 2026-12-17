@@ -1,0 +1,38 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: afb894afecdd4fc4face92f8511531bb, type: 3}
+  m_Name: Gloom_ShellData
+  m_EditorClassIdentifier: Assembly-CSharp::UnitData
+  displayName: Shell
+  enemyDisplayName: 
+  cost: 5
+  portrait: {fileID: 0}
+  maxHp: 1800
+  damage: 100
+  attackInterval: 1.5
+  attackRange: 1.5
+  detectionRadius: 5
+  moveSpeed: 1
+  bodyRadius: 0.7
+  isFlying: 0
+  canTarget: 4
+  hitDelay: 0.25
+  projectilePrefab: {fileID: 0}
+  projectileSpeed: 9
+  framesFolder: Gloom_Shell
+  framesPerSecond: 5
+  idleFramesPerSecond: 3
+  framesScale: 1
+  framesPixelsPerUnit: 14.4
+  playerPrefab: {fileID: 4857059361104428694, guid: 721a5595283f4304e800a9383243b5de, type: 3}
+  enemyPrefab: {fileID: 4857059361104428694, guid: 721a5595283f4304e800a9383243b5de, type: 3}
+  attackSfx: {fileID: 0}
